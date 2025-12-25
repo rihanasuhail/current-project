@@ -1,0 +1,19 @@
+GET http://localhost:3000/posts
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiSmltIiwiaWF0IjoxNzY2Njg4NzUzLCJleHAiOjE3NjY2ODg3Njh9.5rBRwrAS3gh2Y1aO1BIat-enecl-vl3F-is4LCgPhrg
+
+###
+
+POST http://localhost:4000/login
+CONTENT-TYPE: application/json
+
+{
+    "username": "Jim"
+}
+
+###
+POST http://localhost:4000/token
+CONTENT-TYPE: application/json
+
+{
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiSmltIiwiaWF0IjoxNzY2Njg4NzI4fQ.JEIurTduNfS4ZAsJth1B_L7kJV6UgXTaaN58AUtRJUg"
+}
